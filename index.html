@@ -74,10 +74,48 @@
     }
 
     .subtitle {
-      margin: 0 0 24px;
+      margin: 0 0 18px;
       color: var(--muted);
       font-size: 15px;
       line-height: 1.5;
+    }
+
+    .reunion-box {
+      margin: 0 0 24px;
+      padding: 16px 14px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, #ffffff 0%, #edf4ff 100%);
+      border: 1px solid rgba(30, 94, 255, 0.16);
+      box-shadow: 0 10px 24px rgba(30, 94, 255, 0.10);
+    }
+
+    .reunion-label {
+      display: inline-block;
+      margin-bottom: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(30, 94, 255, 0.10);
+      color: var(--blue-dark);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .reunion-title {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .reunion-date {
+      margin: 6px 0 0;
+      font-size: 15px;
+      line-height: 1.4;
+      color: var(--muted);
+      font-weight: 600;
     }
 
     .button {
@@ -178,6 +216,10 @@
         font-size: 24px;
       }
 
+      .reunion-title {
+        font-size: 18px;
+      }
+
       .button {
         font-size: 16px;
         min-height: 58px;
@@ -195,6 +237,12 @@
 
     <h1>Α' Σχολική σας παρουσιάζει</h1>
     <p class="subtitle">Επιλέξτε την ενέργεια που θέλετε και προχωρήστε άμεσα.</p>
+
+    <div class="reunion-box">
+      <span class="reunion-label">School Reunion</span>
+      <p class="reunion-title">Το reunion του σχολείου μας</p>
+      <p class="reunion-date">θα γίνει στις 16/5/2036</p>
+    </div>
 
     <a
       class="button button-youtube"
